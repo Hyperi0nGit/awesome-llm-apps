@@ -1,7 +1,7 @@
 # Core dependencies
 phidata
-agno>=2.2.10
-streamlit==1.40.2
+agno>=2.8.0
+streamlit==1.54.0
 PyPDF2==3.0.1
 streamlit-pdf-viewer==0.0.19
 requests==2.32.3

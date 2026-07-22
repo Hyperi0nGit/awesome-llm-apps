@@ -1,8 +1,8 @@
-streamlit==1.41.1
+streamlit==1.54.0
 openai==1.58.1
 duckduckgo-search>=6.4.2,<9
 typing-extensions>=4.5.0
-agno>=2.2.10
+agno>=2.8.0
 composio-phidata==0.6.9
 composio_core
 composio==0.1.1
